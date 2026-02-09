@@ -1,0 +1,121 @@
+body {
+    background-color: #fff0f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #eb77b1;
+    margin-bottom: 20px;
+}
+
+.message {
+    font-size: 17px;
+    color: #444;
+    line-height: 1.6;
+  white-space: pre-line;   /* keeps your line breaks in order */
+  line-height: 1.6;        /* proper spacing between lines */
+  text-align: left;        /* clean normal reading */
+}
+
+
+img {
+    width: 180px;
+    border-radius: 15px;
+    margin: 25px 0;
+}
+
+.images {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.images img {
+  width: 80px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+/* show alt text below image */
+.images img::after {
+  content: attr(alt);
+  display: block;
+  text-align: center;
+  margin-top: 8px;
+  font-size: 14px;
+  color: #444;
+  font-weight: 500;
+}
+.img-box {
+  text-align: center;
+}
+
+.alt-text {
+  font-size: 13px;
+  color: #555;
+  margin-top: 5px;
+}
+/* Click Me Love Section */
+.love-box {
+  text-align: center;
+  margin-top: 25px;
+}
+
+/* Hide checkbox */
+#loveToggle {
+  display: none;
+}
+
+/* Button style */
+.click-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #ff6aa2, #ff9a9e);
+  color: white;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.click-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Love text (hidden by default) */
+.love-text {
+  margin-top: 20px;
+  font-size: 24px;
+  color: #ff4081;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.5s ease;
+}
+
+/* Show text on click */
+#loveToggle:checked ~ .love-text {
+  opacity: 1;
+  transform: scale(1);
+}
+.footer {
+    font-size: 14px;
+    color: #777;
+}
